@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Bloom Into 2027</title>
-<meta name="claude:search" content="A pastel flower-garden New Year 2027 greeting. Bloom a flower, scratch a card, plant a garden, pluck petals, tie a bouquet and unfold a letter.">
+<title>Bloom Into 2027, Zahayr</title>
+<meta name="claude:search" content="A pastel flower-garden New Year 2027 and anniversary greeting for Zahayr from Amara. Bloom a flower, scratch a card, plant a garden, pluck petals, tie a bouquet and unfold a letter.">
 <link href="https://fonts.googleapis.com/css2?family=Forum&family=Quicksand:wght@500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--pink:#ffced6;--blush:#fff5f5;--butter:#fefdcb;--rose:#e98f9f;--deep:#a83f5c}
@@ -38,15 +38,15 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;border
 @keyframes fall{to{transform:translate(40px,110vh) rotate(500deg)}}
 section>:not(.deco){position:relative;z-index:1}
 </style></head><body>
-<section class="p"><h1 id="t">Goodbye, 2026</h1><button class="bare" id="bud" aria-label="Bloom the flower"><svg width="220" height="220" viewBox="0 0 100 100"><g fill="#fefdcb"></g><circle cx="50" cy="50" r="13" fill="#e98f9f"/></svg></button><p id="h">Tap the flower to start the New Year countdown.</p></section>
+<section class="p"><h1 id="t">Goodbye, 2026</h1><button class="bare" id="bud" aria-label="Bloom the flower"><svg width="220" height="220" viewBox="0 0 100 100"><g fill="#fefdcb"></g><circle cx="50" cy="50" r="13" fill="#e98f9f"/></svg></button><p id="h">Zahayr, tap the flower to start the New Year countdown.</p></section>
 <section id="s1"><h2>Your word for the New Year</h2><div id="card"><span id="word"></span><canvas width="300" height="200"></canvas></div><p>Scratch the card with your finger.</p></section>
 <section><h2>Plant your New Year resolutions</h2><div id="soil" role="button" tabindex="0" aria-label="Plant a flower"></div><p id="g">Tap the garden 7 times, one resolution each.</p></section>
 <section class="y"><h2>New Year wishes, petal by petal</h2><div id="daisy"><i></i></div><p id="w">Pluck a petal to open a wish for 2027.</p></section>
 <section><h2>A bouquet to welcome 2027</h2><p>Choose three things you want more of this year.</p><div class="pick"></div><div id="vase"></div><p id="m" aria-live="polite"></p></section>
-<section class="p"><h2>A New Year letter for you</h2><button id="un">Unfold 💌</button><div id="letter">
-<div class="fold">Dear you,<br><br>Happy New Year! Last night closed one chapter, and this morning gives you 365 clean pages. Some flowers bloom early, some take their time. Neither one is late.</div>
-<div class="fold">You made it through 2026, even the parts you never talked about. I hope 2027 gives you softer soil, warmer mornings, and people who water you back.</div>
-<div class="fold">May your New Year wishes come true one petal at a time.<br><br>Cheers to 2027 🥂<br>From someone who loves watching you bloom</div></div><button id="rain">Celebrate 2027 🎉</button></section>
+<section class="p"><h2>A letter for you, Zahayr</h2><button id="un">Unfold 💌</button><div id="letter">
+<div class="fold">Dear Zahayr,<br><br>Selamat tahun baru, sayang! Dan selamat hari jadi buat kita. 🤍</div>
+<div class="fold">Thank you udah hadir di hidup aku di tahun ini. Makasih buat semua cerita, tawa, dan waktu yang kamu kasih. Tahun ini jadi lebih hangat karena ada kamu.</div>
+<div class="fold">Semoga di tahun berikutnya kita bisa ketemu, ya. Aku pengin ngerayain kita langsung di samping kamu.<br><br>With all my love,<br>Amara</div></div><button id="rain">Celebrate us 🎉</button></section>
 <script>
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
 const C=['#e98f9f','#f2b705','#8aa862','#ff7a9c','#b24a63'];
@@ -55,7 +55,7 @@ $('#bud g').innerHTML=ring(8,29,15)+'<circle cx="50" cy="50" r="30"/>';
 all('section').forEach((s,i)=>{[[-12,6,150],[78,74,130],[82,12,46],[8,82,36]].forEach(([l,t,w],k)=>s.insertAdjacentHTML('afterbegin',`<svg class="deco" viewBox="0 0 100 100" width="${w}" height="${w}" style="left:${l}%;top:${t}%;stroke:${i%5==0?'#fffdd0':C[(i+k)%3]}">${ring(8,29,14)}</svg>`))});
 function shower(n=40){for(let k=0;k<n;k++){const d=document.createElement('div');d.className='drop';d.textContent=['🌸','🌷','🌼','✿'][k%4];d.style.cssText=`left:${Math.random()*100}%;font-size:${16+Math.random()*22}px;color:${C[k%5]};animation-delay:${Math.random()*2}s`;document.body.append(d);setTimeout(()=>d.remove(),6500)}}
 const next=el=>setTimeout(()=>el.closest('section').nextElementSibling?.scrollIntoView(),1600);
-$('#bud').onclick=e=>{const b=e.currentTarget;if(b.classList.contains('open'))return;b.classList.add('open');let k=3;const step=()=>{if(k){$('#t').textContent=k--;setTimeout(step,900)}else{$('#t').textContent='Happy New Year 2027!';$('#h').textContent='A fresh year just opened. Scroll down to celebrate it.';shower(60);next(b)}};step()};
+$('#bud').onclick=e=>{const b=e.currentTarget;if(b.classList.contains('open'))return;b.classList.add('open');let k=3;const step=()=>{if(k){$('#t').textContent=k--;setTimeout(step,900)}else{$('#t').textContent='Happy New Year 2027!';$('#h').textContent='Happy anniversary to us, too. Scroll down to celebrate.';shower(60);next(b)}};step()};
 const words=['Courage','Joy','Peace','Abundance','Love','Growth','Freedom'];
 $('#word').textContent=words[Math.random()*words.length|0];
 const cv=$('canvas'),x=cv.getContext('2d');let down=false,done=false;
@@ -66,12 +66,12 @@ let planted=0;
 function plant(px){const f=document.createElement('span');f.style.cssText=`left:${px}%;height:${15+Math.random()*55}%;--c:${C[planted%5]}`;$('#soil').append(f);const goals=['Sleep earlier','Save a little more','Move my body','Learn something new','Be kinder to myself','Call the people I love','Finally start that dream'];if(planted<7)$('#g').textContent='Planted: '+goals[planted];if(++planted===7){$('#g').textContent='Seven resolutions planted. May 2027 help them grow.';shower(20)}}
 $('#soil').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();plant(e.detail?(e.clientX-r.left)/r.width*100:10+Math.random()*80)};
 $('#soil').onkeydown=e=>{if(e.key==='Enter')plant(10+Math.random()*80)};
-const wishes=['A heart that feels light','Good news on an ordinary day','Friends who show up','Money that stays a while','Deep, restful sleep','A brave first step','A trip worth remembering','Love that feels safe'];
+const wishes=['A heart that feels light','Good news on an ordinary day','Friends who show up','Money that stays a while','Deep, restful sleep','A brave first step','A day when we finally meet','Love that feels safe'];
 let plucked=0;
 wishes.forEach((t,k)=>{const b=document.createElement('button');b.style.setProperty('--r',k*45+'deg');b.setAttribute('aria-label','Petal '+(k+1));b.onclick=()=>{b.classList.add('gone');$('#w').textContent=t;if(++plucked===8){$('#w').textContent=t+'. All eight are yours.';shower(30)}};$('#daisy').prepend(b)});
 const B=[['🌹','love'],['🌻','joy'],['🌷','new beginnings'],['🪻','calm'],['🌼','friendship'],['🌺','adventure']];let sel=[];
 B.forEach(f=>{const b=document.createElement('button');b.textContent=f[0]+' '+f[1];b.setAttribute('aria-pressed','false');b.onclick=()=>{if(sel.includes(f))sel=sel.filter(v=>v!==f);else if(sel.length<3)sel.push(f);else return;const on=sel.includes(f);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);$('#vase').textContent=sel.map(v=>v[0]).join('')+(sel.length===3?'🎀':'');$('#m').textContent=sel.length===3?`Your 2027 bouquet: ${sel[0][1]}, ${sel[1][1]} and ${sel[2][1]}.`:'';if(sel.length===3)shower(15)};$('.pick').append(b)});
 let fold=0;
 $('#un').onclick=()=>{const f=all('.fold');if(fold<3){f[fold++].classList.add('on');$('#un').textContent=fold<3?'Unfold more':'Fold it back'}else{f.forEach(e=>e.classList.remove('on'));fold=0;$('#un').textContent='Unfold 💌'}};
-$('#rain').onclick=()=>{$('#rain').textContent='Happy New Year! 🥂';shower(120)};
+$('#rain').onclick=()=>{$('#rain').textContent='I love you, Zahayr 🤍';shower(120)};
 </script></body></html>
